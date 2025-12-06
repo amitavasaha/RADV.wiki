@@ -1,7 +1,6 @@
 Welcome to the RADV wiki!
 
 TODO list:
-* Put a docker image for deployment
 * Expand Tasks
 * Get more annotated data (from SOTA LLMs)
 * Enable EDGAR API (free tier has only 100 hits/months, so prefer with Google Search over EDGAR API)
